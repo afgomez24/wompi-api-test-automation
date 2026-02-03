@@ -1,0 +1,8 @@
+co\com\wompi\qa\models\TransactionRequest$PaymentMethod.class
+co\com\wompi\qa\utils\Endpoints.class
+co\com\wompi\qa\models\TransactionRequest.class
+co\com\wompi\qa\stepdefinitions\PaymentStepDefinitions.class
+co\com\wompi\qa\utils\TestData.class
+co\com\wompi\qa\tasks\CreateTransaction.class
+co\com\wompi\qa\runners\WompiTestRunner.class
+co\com\wompi\qa\models\TransactionRequest$CustomerData.class
